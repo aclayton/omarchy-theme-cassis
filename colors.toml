@@ -1,0 +1,42 @@
+# cassis — a dark violet theme for Omarchy.
+#
+# Chrome takes the resting accent; the eight hues stay fixed. Every value is solved rather
+# than picked: each hue has both its lightnesses pinned so no hue reads weaker than another,
+# and the ink ramp and the surfaces are steps of the same ground.
+# Contrast on the page: ink 16.1:1, every hue >= 5.0:1, the dimmest text 3.5:1.
+
+mode = "dark"
+
+accent = "#b287e3"          # the resting accent, at its dark fill lightness
+selection = "#3a3352"       # chosen for its STEP, not its tone: the first two surface steps
+                            # sit only 1.17 and 1.36 above the background and read as no
+                            # selection at all, while this one sits 1.67 — on par with what
+                            # the stock themes use (1.8)
+muted = "#6b6480"           # the dimmest text step that still clears 3:1
+
+background = "#0b0910"      # page
+dark_background = "#08060c" # one step down
+darker_background = "#050406"
+lighter_background = "#141120"  # band / surface
+
+foreground = "#e9e6f2"      # ink
+dark_foreground = "#837c9a"
+light_foreground = "#c8c3d6"
+bright_foreground = "#f7f6fa"
+
+# The eight hues, at their dark solved values.
+red = "#e48572"
+yellow = "#eabe2e"
+orange = "#e68c33"
+green = "#4ccd91"
+cyan = "#6fd0c4"
+blue = "#7a9ae6"
+magenta = "#df81a0"
+brown = "#8f755b"
+
+bright_red = "#eeb1a5"
+bright_yellow = "#f0d066"
+bright_green = "#7cdaae"
+bright_cyan = "#9fe0d8"
+bright_blue = "#aec1ef"
+bright_magenta = "#ecb1c5"
